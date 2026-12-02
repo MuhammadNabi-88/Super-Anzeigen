@@ -1,0 +1,67 @@
+/* Suche */
+.search {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+.search__filters {
+  position: sticky;
+  top: calc(var(--header-h) + 134px);
+  max-height: calc(100vh - 220px);
+  overflow: auto;
+}
+.search__results {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+.search__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.search__title {
+  font-size: clamp(22px, 3vw, 30px);
+}
+.search__tools {
+  gap: 8px;
+}
+.search__filterbtn {
+  display: none;
+}
+@media (max-width: 899px) {
+  .search {
+    grid-template-columns: 1fr;
+  }
+  .search__filters {
+    display: none;
+  }
+  .search__filterbtn {
+    display: inline-flex;
+  }
+}
+.help-list {
+  margin-top: 12px;
+  display: grid;
+  gap: 10px;
+  padding-left: 20px;
+  list-style: disc;
+  color: var(--c-text);
+}
+.help-list li::marker {
+  color: var(--c-primary);
+}
+.auth-logo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+.auth-title {
+  text-align: center;
+}
+.auth-sub {
+  text-align: center;
+}
