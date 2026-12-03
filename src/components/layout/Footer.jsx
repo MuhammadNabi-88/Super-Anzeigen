@@ -13,7 +13,29 @@ export default function Footer() {
           <p className="site-footer__small">
             Dein kostenloser Marktplatz für ganz Deutschland.
           </p>
+
+          {/* Studienprojekt Hinweis - WICHTIG */}
+          <p
+            className="site-footer__small"
+            style={{
+              marginTop: "12px",
+              display: "inline-block",
+              background: "#f59e0b",
+              color: "#111827",
+              fontWeight: "700",
+              padding: "6px 10px",
+              borderRadius: "999px",
+              fontSize: "12px",
+              lineHeight: "1.4",
+            }}
+          >
+            ⚠️ Nur Studienprojekt - Kein echter Kauf / Verkauf
+          </p>
+          <p className="site-footer__small" style={{ marginTop: "8px" }}>
+            Alle Anzeigen sind Test-Daten zu Demonstrationszwecken.
+          </p>
         </div>
+
         <div>
           <h4>{SITE.name}</h4>
           <ul>
@@ -31,6 +53,7 @@ export default function Footer() {
             </li>
           </ul>
         </div>
+
         <div>
           <h4>Beliebte Kategorien</h4>
           <ul>
@@ -41,6 +64,7 @@ export default function Footer() {
             ))}
           </ul>
         </div>
+
         <div>
           <h4>Rechtliches</h4>
           <ul>
@@ -56,8 +80,22 @@ export default function Footer() {
           </ul>
         </div>
       </div>
+
       <div className="container site-footer__bottom">
-        © {new Date().getFullYear()} {SITE.name}. Alle Rechte vorbehalten.
+        <div>
+          © {new Date().getFullYear()} {SITE.name}. Alle Rechte vorbehalten.
+        </div>
+        <div
+          className="site-footer__small"
+          style={{ marginTop: "6px", opacity: 0.85 }}
+        >
+          SuperAnzeigen ist ein reines Studien- und Lernprojekt. Es kommen
+          keine realen Kaufverträge zustande, es werden keine realen Zahlungen
+          abgewickelt.{" "}
+          <Link to="/impressum">Impressum</Link> |{" "}
+          <Link to="/datenschutz">Datenschutz</Link> |{" "}
+          <Link to="/agb">Nutzungsbedingungen</Link>
+        </div>
       </div>
     </footer>
   );
