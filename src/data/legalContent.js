@@ -5,19 +5,19 @@ export const LEGAL = {
       {
         h: "Angaben gemäß § 5 DDG",
         p: [
-          "[Muhammad Nabi. SANAAI]",
-          "[MXPLN-Straße und Hausnummer665444]",
+          "[Muhammad Nabi. Soft Outlet]",
+          "[MXPLN-Straße 808]",
           "[72555 Metzingen]",
           "Deutschland",
         ],
       },
       {
         h: "Kontakt",
-        p: ["E-Mail: muhmdnabi.gmail.com", "Telefon: [optional]"],
+        p: ["E-Mail: info@superanzeigen.de", "Telefon: 0088888"],
       },
       {
         h: "Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV",
-        p: ["[Name und Anschrift wie oben]"],
+        p: ["Nabi"],
       },
       {
         h: "Hinweis zum Zweck der Website - Studienprojekt",
@@ -58,7 +58,7 @@ export const LEGAL = {
     sections: [
       {
         h: "Verantwortlicher",
-        p: ["[Name und Anschrift wie im Impressum], E-Mail: [E-Mail-Adresse]"],
+        p: ["Muhammad Nabi, info@superanzeigen.de"],
       },
       {
         h: "Zweck der Website - Studienprojekt",
@@ -175,7 +175,7 @@ export const LEGAL = {
       },
       {
         h: "9. Kontakt",
-        p: ["Bei Fragen: [deine E-Mail-Adresse]"],
+        p: ["Bei Fragen: info@superanzeigen.de"],
       },
     ],
   },

@@ -8,9 +8,8 @@ export default function LegalPage({ doc }) {
     <div className="container container--narrow page stack">
       <h1>{page.title}</h1>
       <p className="alert alert--info">
-        Hinweis für den Betreiber: Dies ist eine Vorlage. Trage deine echten
-        Angaben ein und lass die Texte rechtlich prüfen (Datei
-        src/data/legalContent.js).
+        ⚠️ Hinweis: Diese Website ist kein echter Marktplatz. Sie ist nur ein Studienprojekt zu Lern- und Demonstrationszwecken. Es findet kein echter Kauf oder Verkauf statt. (Datei
+        ).
       </p>
       {page.sections.map((s) => (
         <section key={s.h} className="card stack">
